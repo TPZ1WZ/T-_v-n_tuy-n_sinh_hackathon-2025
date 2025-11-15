@@ -1,0 +1,22 @@
+openai-agents
+python-dotenv==1.0.1
+openai
+google-generative-ai
+pandas
+gspread
+oauth2client
+flask_cors
+streamlit
+faiss-cpu
+sentence-transformers
+chromadb
+scikit-learn
+numpy
+plotly
+Pillow
+
+# Notes:
+# - `google-generative-ai` provides the `google.generativeai` client used by serve.py
+# - scikit-learn: for ML prediction models
+# - plotly: for interactive charts
+# - Pin versions if you need reproducible installs
